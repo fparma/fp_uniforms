@@ -1,6 +1,6 @@
 class CfgPatches
 {
-	class sim_extra_gear
+	class sim_extra_gear_WS
 	{
 		requiredAddons[]=
 		{
